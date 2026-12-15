@@ -1,5 +1,5 @@
 ---
-title: "Shop All 98 Products: The Full Such & So Collection"
+title: "Shop All 99 Products: The Full Such & So Collection"
 description: "Browse every Such & So product in one place: Christmas ornaments and stockings, printable games and cookbooks, planners, bedding, pillows, wall art, rugs, bathroom decor and more."
 tags:
   - shop
@@ -10,7 +10,14 @@ Every product from our Etsy shop, organized by category. Tap any item to see det
 
 <div class="chips"><a href="#christmas-decor">Christmas Decor (6)</a><a href="#digital-christmas-and-new-year-games">Christmas and New Year Games (6)</a><a href="#digital-holiday-cookbooks">Holiday Cookbooks (9)</a><a href="#digital-planners-and-spreadsheets">Planners and Spreadsheets (6)</a><a href="#digital-kids-activities-and-party-kits">Kids Activities and Party Kits (6)</a><a href="#bedding-and-duvet-covers">Bedding and Duvet Covers (29)</a><a href="#pillows-and-pillow-shams">Pillows and Pillow Shams (14)</a><a href="#blankets-and-throws">Blankets and Throws (2)</a><a href="#meditation-rugs">Meditation Rugs (3)</a><a href="#wall-art">Wall Art (8)</a><a href="#bathroom">Bathroom (4)</a><a href="#table-and-window">Table and Window (2)</a><a href="#tote-bags">Tote Bags (2)</a><a href="#kids-books">Kids Books (1)</a></div>
 
-<!-- NEW-ARRIVALS-START --><!-- NEW-ARRIVALS-END -->
+<!-- NEW-ARRIVALS-START -->
+## New Arrivals
+
+*Our newest designs, added automatically as soon as they go live on Etsy.*
+
+<div class="guide-cards product-grid"><a class="guide-card" href="https://www.etsy.com/listing/4641050915" target="_blank" rel="noopener"><img src="" alt="Navy Celestial Duvet Cover Set" loading="lazy"><span>Navy Celestial Duvet Cover Set</span></a></div>
+
+<!-- NEW-ARRIVALS-END -->
 
 ## Christmas Decor
 
