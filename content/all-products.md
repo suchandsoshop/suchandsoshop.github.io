@@ -1,5 +1,5 @@
 ---
-title: "Shop All 99 Products: The Full Such & So Collection"
+title: "Shop All 100 Products: The Full Such & So Collection"
 description: "Browse every Such & So product in one place: Christmas ornaments and stockings, printable games and cookbooks, planners, bedding, pillows, wall art, rugs, bathroom decor and more."
 tags:
   - shop
@@ -15,7 +15,7 @@ Every product from our Etsy shop, organized by category. Tap any item to see det
 
 *Our newest designs, added automatically as soon as they go live on Etsy.*
 
-<div class="guide-cards product-grid"><a class="guide-card" href="https://www.etsy.com/listing/4641050915" target="_blank" rel="noopener"><img src="" alt="Navy Celestial Duvet Cover Set" loading="lazy"><span>Navy Celestial Duvet Cover Set</span></a></div>
+<div class="guide-cards product-grid"><a class="guide-card" href="https://www.etsy.com/listing/4649442817" target="_blank" rel="noopener"><img src="" alt="Coastal Seashell Duvet Cover Set" loading="lazy"><span>Coastal Seashell Duvet Cover Set</span></a><a class="guide-card" href="https://www.etsy.com/listing/4641050915" target="_blank" rel="noopener"><img src="" alt="Navy Celestial Duvet Cover Set" loading="lazy"><span>Navy Celestial Duvet Cover Set</span></a></div>
 
 <!-- NEW-ARRIVALS-END -->
 
